@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student</title>
+    <link rel="stylesheet" href="./styless.css">
+</head>
+
+<body>
+    <h1>Student Registration Form</h1>
+
+    <form action="backend.php" class="form-container">
+
+        <div class="form-group">
+            <label for="rollno">Roll no. :</label>
+            <input type="text" id="rollno" name="rollno">
+        </div>
+
+        <div class="form-group">
+            <label for="first-name">Student name :</label>
+            <input type="text" id="first-name" name="first_name" placeholder="First Name">
+            <span class="dash">-</span>
+            <input type="text" id="last-name" name="last_name" placeholder="Last Name">
+        </div>
+
+        <div class="form-group">
+            <label for="father-name">Father's name :</label>
+            <input type="text" id="father-name" name="father_name">
+        </div>
+
+        <div class="form-group dob">
+            <label>Date of birth :</label>
+            <input type="text" name="day" placeholder="Day" maxlength="2" class="dob-input">
+            <span class="slash">-</span>
+            <input type="text" name="month" placeholder="Month" maxlength="2" class="dob-input">
+            <span class="slash">-</span>
+            <input type="text" name="year" placeholder="Year" maxlength="4" class="dob-input">
+            <span>(DD-MM-YYYY)</span>
+        </div>
+
+        <div class="form-group">
+            <label for="mobileno">Mobile no. :</label>
+            <div class="mobile-input">
+                <select id="country-code" name="country_code" class="country-code">
+                    <option value="+91">+91</option>
+                    <option value="+92" selected>+92</option>
+                    <option value="+1">+1</option>
+                    <option value="+44">+44</option>
+                    <option value="+61">+61</option>
+                </select>
+                <span class="dash">-</span>
+                <input type="text" id="mobileno" name="mobileno">
+            </div>
+        </div>
+
+
+        <div class="form-group">
+            <label for="email">Email id :</label>
+            <input type="email" id="email" name="email">
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password :</label>
+            <input type="password" id="password" name="password">
+        </div>
+
+        <div class="form-group">
+            <label>Gender :</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+        </div>
+
+
+        <div class="form-group">
+            <label>Department :</label>
+            <input type="radio" id="cs" name="department" value="CS"> CS
+            <input type="radio" id="se" name="department" value="SE"> SE
+            <input type="radio" id="it" name="department" value="IT"> IT
+            <input type="radio" id="ai" name="department" value="AI"> AI
+        </div>
+
+        <div class="form-group">
+            <label for="course">Course :</label>
+            <select id="course" name="course">
+                <option>------------------------- Select Current Course's ------------------</option>
+                <option value="ITC">ITC</option>
+                <option value="PF">PF</option>
+                <option value="OOP">OOP</option>
+                <option value="DSA">DSA</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="image">Student photo :</label>
+            <input type="file" id="image" name="image" accept="image/*">
+        </div>
+
+        <div class="form-group">
+            <label for="city">City :</label>
+            <input type="text" id="city" name="city">
+        </div>
+
+        <div class="form-group">
+            <label for="address">Address :</label>
+            <textarea id="address" name="address"></textarea>
+        </div>
+
+        <div class="form-group submit-btn">
+            <button type="submit">Register</button>
+        </div>
+    </form>
+</body>
+
+</html>
